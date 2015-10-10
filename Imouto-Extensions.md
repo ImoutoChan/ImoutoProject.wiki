@@ -22,7 +22,7 @@ Green — there are images in collection, that has current image as a relative (
 If you move the mouse cursor over image, it's opacity return to 100%.
 Also, you can toggle "enabled" status extension by clicking on extension button in menu. 
 
-Extensions store results from **Image Service** in cache. In order to reset cache, in chrome click extension button by right moues button and click on "Reset cache". In Firefox just disable-enable it.
+Extensions store results from **Image Service** in cache. In order to reset cache, in chrome click extension button by right mouse button and click on "Reset cache". In Firefox just disable-enable it.
 
 ## Iqdb search by pressing **CTRL+Q**
 
