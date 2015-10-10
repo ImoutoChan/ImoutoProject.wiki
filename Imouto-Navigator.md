@@ -1,7 +1,7 @@
 # Installation
 
 No action required. Just unzip the application to any directory and use.  
-Program works correctly only while **Imouto Service** running.
+Program works correctly only while **Imouto Service** is running.
 
 # Functionality
 
