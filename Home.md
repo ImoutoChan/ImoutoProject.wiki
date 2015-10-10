@@ -1,3 +1,5 @@
+# [Quick start guide](https://github.com/ImoutoChan/ImoutoProject/wiki/Quick-start-guide)
+
 # Applications
 
 1. [Imouto Viewer](https://github.com/ImoutoChan/ImoutoProject/wiki/Imouto-Viewer)
