@@ -16,7 +16,7 @@ In extension tab click settings button, then "Install add-ons from file.." and s
 ![Extension](https://dl.dropbox.com/s/elf3rkcfkf4esxx/2015-10-10_21-28-43.png)
 
 Extensions highlight images, that already saved.  
-Red — there is image in collection with same hash
+Red — there is image in collection with same hash  
 Green — there are images in collection, that has current image as a relative (child or parent)
 
 If you move the mouse cursor over image, it's opacity return to 100%.
