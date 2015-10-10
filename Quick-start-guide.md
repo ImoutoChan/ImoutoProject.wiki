@@ -14,3 +14,5 @@
 7. Install **Imouto Extensions** if your want to see what images already saved.
 
 8. Configure association for image files, if you want to see your images with tags with **Imouto Viewer** app
+
+9. Read about application features and other helpful information [in wiki pages](https://github.com/ImoutoChan/ImoutoProject/wiki) of each app.
