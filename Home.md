@@ -2,5 +2,5 @@
 
 1. [Imouto Viewer](https://github.com/ImoutoChan/ImoutoProject/wiki/Imouto-Viewer)
 2. [Imouto Service](https://github.com/ImoutoChan/ImoutoProject/wiki/Imouto-Service)
-3. Imouto Navigator
+3. [Imouto Navigator](https://github.com/ImoutoChan/ImoutoProject/wiki/Imouto-Navigator)
 4. Imouto Extensions
