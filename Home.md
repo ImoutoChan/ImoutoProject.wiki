@@ -1,6 +1,6 @@
 # List of content
 
 1. [Imouto Viewer](https://github.com/ImoutoChan/ImoutoProject/wiki/Imouto-Viewer)
-2. Imouto Service
+2. [Imouto Service](https://github.com/ImoutoChan/ImoutoProject/wiki/Imouto-Service)
 3. Imouto Navigator
 4. Imouto Extensions
