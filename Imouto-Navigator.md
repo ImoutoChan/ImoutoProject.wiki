@@ -1,14 +1,14 @@
 # Installation
 
-No action required. Just unzip the application to any directory and use.
+No action required. Just unzip the application to any directory and use.  
 Program works correctly only while **Imouto Service** running.
 
 # Functionality
 
 ## Hotkeys
 
-**T** — tags edit window
-**WHEEL** — scroll
+**T** — tags edit window  
+**WHEEL** — scroll  
 **CTRL+WHEEL** — zoom
 
 ## Main window
