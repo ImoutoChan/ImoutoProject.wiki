@@ -1,7 +1,7 @@
 # Installation
 After copying program to necessary folder you need to configure some parsing settings. After first run, "settings.xml" file will appear in program root folder.
 
-It should look like this:
+It should looks like this:
 
     <?xml version="1.0" encoding="utf-8"?>  
     <SettingsM xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">  
