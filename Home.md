@@ -1,4 +1,4 @@
-# List of content
+# Applications
 
 1. [Imouto Viewer](https://github.com/ImoutoChan/ImoutoProject/wiki/Imouto-Viewer)
 2. [Imouto Service](https://github.com/ImoutoChan/ImoutoProject/wiki/Imouto-Service)
