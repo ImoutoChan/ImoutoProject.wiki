@@ -1,7 +1,7 @@
 -1. Video instruction with installation process and some features:
 https://www.youtube.com/watch?v=uw-8xlBzvoY
 
-0. Make sure tha .NET Framework 4.5 (already installed on windows  8 and above, [can be downloaded here](https://www.microsoft.com/en-US/download/details.aspx?id=42642)) and SQL LocalDB 2014 ([can be downloaded here](https://www.microsoft.com/en-US/download/details.aspx?id=42299)) are installed.
+0. Make sure that .NET Framework 4.5 (already installed on windows  8 and above, [can be downloaded here](https://www.microsoft.com/en-US/download/details.aspx?id=42642)) and SQL LocalDB 2014 ([can be downloaded here](https://www.microsoft.com/en-US/download/details.aspx?id=42299)) are installed.
 
 1. Download last release from [here](https://github.com/ImoutoChan/ImoutoProject/releases).
 
